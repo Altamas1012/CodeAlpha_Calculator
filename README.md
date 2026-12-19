@@ -17,9 +17,9 @@ A modern and professional calculator built using HTML, CSS and JavaScript.
 - CSS3
 - JavaScript
 
-## 📸 Screenshots
+## 📸 Project Screenshots 
 
-Screenshots will be added soon.
+(Capture calculator.png)
 
 ## 📂 Project Structure
 
