@@ -1,0 +1,189 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: #080b0d;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 25px;
+    background: #141a1d;
+    border: 1px solid #283438;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.top h2 {
+    color: white;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.top h2 span {
+    color: #39ff88;
+}
+
+.top p {
+    color: #899397;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.mode {
+    background: #25332c;
+    color: #39ff88;
+    border: 1px solid #39ff88;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.display {
+    background: #090e10;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    min-height: 110px;
+    text-align: right;
+    border: 1px solid #273331;
+}
+
+#previous {
+    color: #7c8985;
+    font-size: 14px;
+    min-height: 22px;
+}
+
+#result {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #39ff88;
+    text-align: right;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.buttons button {
+    height: 55px;
+    border: none;
+    border-radius: 12px;
+    background: #222c30;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buttons button:hover {
+    background: #34433f;
+    transform: translateY(-2px);
+}
+
+.buttons .special {
+    background: #3b2929;
+    color: #ff7777;
+}
+
+.buttons .operator {
+    background: #263c33;
+    color: #39ff88;
+    font-size: 22px;
+}
+
+.buttons .equal {
+    background: #39ff88;
+    color: #08120c;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.buttons .equal:hover {
+    background: #20d96d;
+}
+
+.history {
+    margin-top: 25px;
+    border-top: 1px solid #293438;
+    padding-top: 18px;
+    
+}
+.hst{
+    display: flex;
+    justify-content: space-between;
+}
+#Dbutton{
+    background: #263c33;
+    color: #20d96d;
+    border-radius: 5px;
+    text-align: center;
+    padding: 5px;
+    border: none;
+    cursor: pointer;
+
+}
+#Dbutton:hover{
+    background: red;
+    color: white;
+}
+
+.history h3 {
+    color: #39ff88;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+#historyList {
+    color: #aab5b0;
+    font-size: 13px;
+    max-height: 100px;
+    overflow-y: auto;
+}
+
+.history-item {
+    padding: 7px 0;
+    border-bottom: 1px solid #293438;
+    overflow-wrap: anywhere;
+}
+
+@media(max-width: 400px) {
+    .calculator {
+        padding: 15px;
+    }
+
+    .buttons {
+        gap: 7px;
+    }
+
+    .buttons button {
+        height: 50px;
+        font-size: 15px;
+    }
+}
